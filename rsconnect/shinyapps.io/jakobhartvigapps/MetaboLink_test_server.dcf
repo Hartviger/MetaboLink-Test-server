@@ -1,0 +1,12 @@
+name: MetaboLink_test_server
+title: Metabolink_test_server
+username: jakobhartvigapps
+account: jakobhartvigapps
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15717821
+bundleId: 11545125
+url: https://jakobhartvigapps.shinyapps.io/MetaboLink_test_server/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

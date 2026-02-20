@@ -1,0 +1,13 @@
+name: Metabolink_test
+title: Metabolink_test
+username: jakobhartvigapps
+account: jakobhartvigapps
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15860799
+bundleId: 11080264
+url: https://jakobhartvigapps.shinyapps.io/Metabolink_test/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: example_files/fetus seq neg.csv|example_files/fetus seq pos.csv|example_files/Liverfetus_lipid_neg1.csv|example_files/Liverfetus_lipid_pos1.csv|example_files/README.md
